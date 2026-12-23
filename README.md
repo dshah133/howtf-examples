@@ -11,3 +11,5 @@ Each folder has its own README with build and run steps.
 | [`demo/rdma-fork-dontfork`](demo/rdma-fork-dontfork) | [howtf did a four-byte buffer crash the checkpoint worker?](https://howtf.io/blog/four-bytes-one-page/) |
 | [`demo/nccl-teardown-fin`](demo/nccl-teardown-fin) | [howtf did the training job hang after the training was done?](https://howtf.io/blog/close-is-not-a-message/) |
 | [`demo/clock-signed-slew`](demo/clock-signed-slew) | [howtf did the clock just keep slowing down?](https://howtf.io/blog/asking-the-clock-to-slow-down/) |
+
+MIT licensed, see [LICENSE](LICENSE).
